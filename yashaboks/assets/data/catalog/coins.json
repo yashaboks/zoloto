@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261128-194610-o0t5-1.jpg",
+        "/assets/img/tg-20261128-194610-o0t5-2.jpg",
+        "/assets/img/tg-20261128-194610-o0t5-3.jpg"
+      ],
+      "name_uk": "Монета 5 рублів",
+      "proba": 900,
+      "weight": "4.29",
+      "length": "",
+      "price": 32000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261128-194426-xez0-1.jpg",
         "/assets/img/tg-20261128-194426-xez0-2.jpg",
         "/assets/img/tg-20261128-194426-xez0-3.jpg"
