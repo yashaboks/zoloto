@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261130-182445-clnl-1.jpg",
-        "/assets/img/tg-20261130-182445-clnl-2.jpg",
-        "/assets/img/tg-20261130-182445-clnl-3.jpg"
-      ],
-      "name_uk": "Виріб",
-      "proba": 585,
-      "weight": "1",
-      "length": "",
-      "price": 3300,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261110-200330-fxdp-1.jpg",
         "/assets/img/tg-20261110-200330-fxdp-2.jpg",
         "/assets/img/tg-20261110-200330-fxdp-3.jpg"
