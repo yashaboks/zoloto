@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261130-174741-ermg-1.jpg",
+        "/assets/img/tg-20261130-174741-ermg-2.jpg",
+        "/assets/img/tg-20261130-174741-ermg-3.jpg"
+      ],
+      "name_uk": "Браслет продажа в Харькове",
+      "proba": 585,
+      "weight": "19.14",
+      "length": "20",
+      "price": 67000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261114-081546-ztym-1.jpg",
         "/assets/img/tg-20261114-081546-ztym-2.jpg",
         "/assets/img/tg-20261114-081546-ztym-3.jpg"
