@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261130-174219-b6dc-1.jpg",
+        "/assets/img/tg-20261130-174219-b6dc-2.jpg",
+        "/assets/img/tg-20261130-174219-b6dc-3.jpg"
+      ],
+      "name_uk": "Монета АУ-55",
+      "proba": 900,
+      "weight": "8.6",
+      "length": "",
+      "price": 81000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261128-194610-o0t5-1.jpg",
         "/assets/img/tg-20261128-194610-o0t5-2.jpg",
         "/assets/img/tg-20261128-194610-o0t5-3.jpg"
