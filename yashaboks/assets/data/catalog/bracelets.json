@@ -2,6 +2,17 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261130-180946-1esy-1.jpg"
+      ],
+      "name_uk": "Браслет",
+      "proba": 585,
+      "weight": "2.66",
+      "length": "18",
+      "price": 9300,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261130-174741-ermg-1.jpg",
         "/assets/img/tg-20261130-174741-ermg-2.jpg",
         "/assets/img/tg-20261130-174741-ermg-3.jpg"
