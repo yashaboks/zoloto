@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261130-182312-nh69-1.jpg",
-        "/assets/img/tg-20261130-182312-nh69-2.jpg",
-        "/assets/img/tg-20261130-182312-nh69-3.jpg"
-      ],
-      "name_uk": "Ланцюжок",
-      "proba": 583,
-      "weight": "72.63",
-      "length": "60",
-      "price": 254200,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261106-134627-cs8o-1.jpg"
       ],
       "name_uk": "Ланцюжок чоловічий",
@@ -32,28 +19,6 @@
       "proba": 585,
       "weight": "242",
       "length": "90",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-215029-y9tv-1.jpg"
-      ],
-      "name_uk": "Ланцюжок",
-      "proba": 585,
-      "weight": "66.9",
-      "length": "60",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-214247-ysii-1.jpg"
-      ],
-      "name_uk": "Ланцюжок",
-      "proba": 583,
-      "weight": "51.11",
-      "length": "60",
       "price": null,
       "status": "available"
     },
