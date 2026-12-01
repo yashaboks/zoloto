@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261130-182750-3yz3-1.jpg",
-        "/assets/img/tg-20261130-182750-3yz3-2.jpg",
-        "/assets/img/tg-20261130-182750-3yz3-3.jpg"
-      ],
-      "name_uk": "продажа в Харькове",
-      "proba": 583,
-      "weight": "51.12",
-      "length": "53",
-      "price": 178900,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261130-182312-nh69-1.jpg",
         "/assets/img/tg-20261130-182312-nh69-2.jpg",
         "/assets/img/tg-20261130-182312-nh69-3.jpg"
