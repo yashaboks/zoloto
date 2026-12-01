@@ -15,44 +15,6 @@
     },
     {
       "photos": [
-        "/assets/img/tg-20261128-100738-7ioh-1.jpg",
-        "/assets/img/tg-20261128-100738-7ioh-2.jpg"
-      ],
-      "name_uk": "Підвіска без каменя",
-      "proba": 585,
-      "weight": "3",
-      "length": "",
-      "price": 10800,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261115-135303-gh1b-1.jpg",
-        "/assets/img/tg-20261115-135303-gh1b-2.jpg",
-        "/assets/img/tg-20261115-135303-gh1b-3.jpg"
-      ],
-      "name_uk": "Підвіска, хрестик",
-      "proba": 585,
-      "weight": "8.8",
-      "length": "5.8",
-      "price": 33500,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261107-112707-tdff-1.jpg",
-        "/assets/img/tg-20261107-112707-tdff-2.jpg",
-        "/assets/img/tg-20261107-112707-tdff-3.jpg"
-      ],
-      "name_uk": "Ладанка",
-      "proba": 583,
-      "weight": "11.11",
-      "length": "",
-      "price": 45000,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261106-185602-gta9-1.jpg",
         "/assets/img/tg-20261106-185602-gta9-2.jpg",
         "/assets/img/tg-20261106-185602-gta9-3.jpg"
@@ -60,28 +22,6 @@
       "name_uk": "Підвіска, хрест",
       "proba": 585,
       "weight": "26.08",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261104-114222-963x-1.jpg"
-      ],
-      "name_uk": "Підвіска «Хрест»",
-      "proba": 585,
-      "weight": "2.71",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-225400-4xe8-1.jpg"
-      ],
-      "name_uk": "Подвеска",
-      "proba": 585,
-      "weight": "1.85",
       "length": "",
       "price": null,
       "status": "available"
@@ -121,83 +61,6 @@
     },
     {
       "photos": [
-        "/assets/img/tg-20261103-225136-ppky-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "3.43",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-225107-1f6z-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.8",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-225037-g08t-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "0.85",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-225006-t2k2-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "0.8",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224923-atbb-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.92",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224856-tt46-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "2.38",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224829-viqz-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 583,
-      "weight": "1.76",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261103-224800-mmn7-1.jpg"
       ],
       "name_uk": "Підвіска",
@@ -214,50 +77,6 @@
       "name_uk": "Підвіска",
       "proba": 583,
       "weight": "2.68",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224704-w6eo-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.25",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224632-6xri-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.25",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224601-5dcr-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "6.23",
-      "length": "",
-      "price": null,
-      "status": "available"
-    },
-    {
-      "photos": [
-        "/assets/img/tg-20261103-224527-h9r3-1.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.36",
       "length": "",
       "price": null,
       "status": "available"
