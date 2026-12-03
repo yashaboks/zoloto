@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261203-145242-tarn-1.jpg",
+        "/assets/img/tg-20261203-145242-tarn-2.jpg",
+        "/assets/img/tg-20261203-145242-tarn-3.jpg"
+      ],
+      "name_uk": "Хрестик",
+      "proba": 585,
+      "weight": "20.89",
+      "length": "5",
+      "price": 77000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261128-102104-3spp-1.jpg",
         "/assets/img/tg-20261128-102104-3spp-2.jpg",
         "/assets/img/tg-20261128-102104-3spp-3.jpg"
