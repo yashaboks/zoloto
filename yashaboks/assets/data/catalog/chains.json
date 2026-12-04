@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261204-142613-erh4-1.jpg",
+        "/assets/img/tg-20261204-142613-erh4-2.jpg",
+        "/assets/img/tg-20261204-142613-erh4-3.jpg"
+      ],
+      "name_uk": "Ланцюжок, плетіння бісмарк",
+      "proba": 585,
+      "weight": "17.6",
+      "length": "60",
+      "price": 66000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261106-134627-cs8o-1.jpg"
       ],
       "name_uk": "Ланцюжок чоловічий",
