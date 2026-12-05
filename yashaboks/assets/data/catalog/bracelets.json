@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261205-104757-vw7j-1.jpg",
+        "/assets/img/tg-20261205-104757-vw7j-2.jpg",
+        "/assets/img/tg-20261205-104757-vw7j-3.jpg"
+      ],
+      "name_uk": "Браслет",
+      "proba": 585,
+      "weight": "3.46",
+      "length": "18",
+      "price": 12800,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261114-081546-ztym-1.jpg",
         "/assets/img/tg-20261114-081546-ztym-2.jpg",
         "/assets/img/tg-20261114-081546-ztym-3.jpg"
