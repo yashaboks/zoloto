@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261205-105945-ukz2-1.jpg",
-        "/assets/img/tg-20261205-105945-ukz2-2.jpg",
-        "/assets/img/tg-20261205-105945-ukz2-3.jpg"
-      ],
-      "name_uk": "Каблучка",
-      "proba": 585,
-      "weight": "8.52",
-      "length": "20",
-      "price": 30000,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261205-105748-tv0u-1.jpg",
         "/assets/img/tg-20261205-105748-tv0u-2.jpg",
         "/assets/img/tg-20261205-105748-tv0u-3.jpg"
