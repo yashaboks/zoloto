@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261208-102433-a73q-1.jpg",
+        "/assets/img/tg-20261208-102433-a73q-2.jpg",
+        "/assets/img/tg-20261208-102433-a73q-3.jpg"
+      ],
+      "name_uk": "Підвіска Хрест",
+      "proba": 585,
+      "weight": "6.53",
+      "length": "5",
+      "price": 23000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261203-145242-tarn-1.jpg",
         "/assets/img/tg-20261203-145242-tarn-2.jpg",
         "/assets/img/tg-20261203-145242-tarn-3.jpg"
