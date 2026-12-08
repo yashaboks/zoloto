@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261208-102200-r2rw-1.jpg",
+        "/assets/img/tg-20261208-102200-r2rw-2.jpg",
+        "/assets/img/tg-20261208-102200-r2rw-3.jpg"
+      ],
+      "name_uk": "Ланцюг",
+      "proba": 585,
+      "weight": "19.3",
+      "length": "60",
+      "price": 68000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261207-142234-o2nc-1.jpg",
         "/assets/img/tg-20261207-142234-o2nc-2.jpg",
         "/assets/img/tg-20261207-142234-o2nc-3.jpg"
