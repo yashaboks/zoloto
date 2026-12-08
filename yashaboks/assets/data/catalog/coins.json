@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261208-190303-xf7t-1.jpg",
+        "/assets/img/tg-20261208-190303-xf7t-2.jpg",
+        "/assets/img/tg-20261208-190303-xf7t-3.jpg"
+      ],
+      "name_uk": "Монета 10 рублів",
+      "proba": 900,
+      "weight": "8.6",
+      "length": "",
+      "price": 60000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261208-190148-at4f-1.jpg",
         "/assets/img/tg-20261208-190148-at4f-2.jpg",
         "/assets/img/tg-20261208-190148-at4f-3.jpg"
