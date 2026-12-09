@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261209-130158-ede4-1.jpg",
+        "/assets/img/tg-20261209-130158-ede4-2.jpg",
+        "/assets/img/tg-20261209-130158-ede4-3.jpg"
+      ],
+      "name_uk": "Ланцюжок, плетіння якірне",
+      "proba": 585,
+      "weight": "63.99",
+      "length": "65",
+      "price": 243000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261209-130043-h3dw-1.jpg",
         "/assets/img/tg-20261209-130043-h3dw-2.jpg",
         "/assets/img/tg-20261209-130043-h3dw-3.jpg"
