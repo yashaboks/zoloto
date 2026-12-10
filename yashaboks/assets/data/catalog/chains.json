@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261210-082436-rxa3-1.jpg",
-        "/assets/img/tg-20261210-082436-rxa3-2.jpg",
-        "/assets/img/tg-20261210-082436-rxa3-3.jpg"
-      ],
-      "name_uk": "Ланцюжок, плетіння якір",
-      "proba": 585,
-      "weight": "30.6",
-      "length": "62",
-      "price": 107000,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261106-134627-cs8o-1.jpg"
       ],
       "name_uk": "Ланцюжок чоловічий",
