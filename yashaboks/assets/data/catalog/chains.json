@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261210-143839-k6b1-1.jpg",
+        "/assets/img/tg-20261210-143839-k6b1-2.jpg",
+        "/assets/img/tg-20261210-143839-k6b1-3.jpg"
+      ],
+      "name_uk": "Ланцюжок",
+      "proba": 585,
+      "weight": "15.21",
+      "length": "65",
+      "price": 53500,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261106-134627-cs8o-1.jpg"
       ],
       "name_uk": "Ланцюжок чоловічий",
