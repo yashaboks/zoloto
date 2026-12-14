@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261214-142240-tf9k-1.jpg",
-        "/assets/img/tg-20261214-142240-tf9k-2.jpg",
-        "/assets/img/tg-20261214-142240-tf9k-3.jpg"
-      ],
-      "name_uk": "Браслет жіночий",
-      "proba": 585,
-      "weight": "15",
-      "length": "18",
-      "price": 55500,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261103-221459-lpsy-1.jpg"
       ],
       "name_uk": "Браслет жіночий",
