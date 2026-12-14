@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261214-121108-366p-1.jpg",
+        "/assets/img/tg-20261214-121108-366p-2.jpg",
+        "/assets/img/tg-20261214-121108-366p-3.jpg"
+      ],
+      "name_uk": "Сережки",
+      "proba": 585,
+      "weight": "15.8",
+      "length": "",
+      "price": 55000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261103-223931-75rx-1.jpg"
       ],
       "name_uk": "Сережки",
