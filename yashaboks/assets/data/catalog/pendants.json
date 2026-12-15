@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261215-074824-shc8-1.jpg",
-        "/assets/img/tg-20261215-074824-shc8-2.jpg",
-        "/assets/img/tg-20261215-074824-shc8-3.jpg"
-      ],
-      "name_uk": "Підвіска",
-      "proba": 585,
-      "weight": "1.53",
-      "length": "",
-      "price": 5500,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261208-102433-a73q-1.jpg",
         "/assets/img/tg-20261208-102433-a73q-2.jpg",
         "/assets/img/tg-20261208-102433-a73q-3.jpg"
