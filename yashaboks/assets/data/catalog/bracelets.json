@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261217-153955-f2lc-1.jpg",
-        "/assets/img/tg-20261217-153955-f2lc-2.jpg",
-        "/assets/img/tg-20261217-153955-f2lc-3.jpg"
-      ],
-      "name_uk": "Браслет чоловічий",
-      "proba": 585,
-      "weight": "58.14",
-      "length": "20",
-      "price": 210000,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261103-221459-lpsy-1.jpg"
       ],
       "name_uk": "Браслет жіночий",
