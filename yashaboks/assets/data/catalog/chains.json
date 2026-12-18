@@ -2,19 +2,6 @@
   "items": [
     {
       "photos": [
-        "/assets/img/tg-20261218-070747-ksxu-1.jpg",
-        "/assets/img/tg-20261218-070747-ksxu-2.jpg",
-        "/assets/img/tg-20261218-070747-ksxu-3.jpg"
-      ],
-      "name_uk": "Ланцюжок",
-      "proba": 585,
-      "weight": "110.86",
-      "length": "65",
-      "price": 410000,
-      "status": "available"
-    },
-    {
-      "photos": [
         "/assets/img/tg-20261211-181433-sch6-1.jpg",
         "/assets/img/tg-20261211-181433-sch6-2.jpg",
         "/assets/img/tg-20261211-181433-sch6-3.jpg"
