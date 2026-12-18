@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261218-095843-zz3k-1.jpg",
+        "/assets/img/tg-20261218-095843-zz3k-2.jpg",
+        "/assets/img/tg-20261218-095843-zz3k-3.jpg"
+      ],
+      "name_uk": "Браслет з діамантом",
+      "proba": 585,
+      "weight": "7.58",
+      "length": "19",
+      "price": null,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261103-221459-lpsy-1.jpg"
       ],
       "name_uk": "Браслет жіночий",
