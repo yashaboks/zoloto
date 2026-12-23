@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261223-122519-ajm0-1.jpg",
+        "/assets/img/tg-20261223-122519-ajm0-2.jpg",
+        "/assets/img/tg-20261223-122519-ajm0-3.jpg"
+      ],
+      "name_uk": "Підвіска хрест",
+      "proba": 585,
+      "weight": "9.1",
+      "length": "6",
+      "price": 3500,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261208-102433-a73q-1.jpg",
         "/assets/img/tg-20261208-102433-a73q-2.jpg",
         "/assets/img/tg-20261208-102433-a73q-3.jpg"
