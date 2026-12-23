@@ -2,6 +2,19 @@
   "items": [
     {
       "photos": [
+        "/assets/img/tg-20261223-151629-jxk9-1.jpg",
+        "/assets/img/tg-20261223-151629-jxk9-2.jpg",
+        "/assets/img/tg-20261223-151629-jxk9-3.jpg"
+      ],
+      "name_uk": "Зливок",
+      "proba": 999,
+      "weight": "100",
+      "length": "",
+      "price": 600000,
+      "status": "available"
+    },
+    {
+      "photos": [
         "/assets/img/tg-20261110-200330-fxdp-1.jpg",
         "/assets/img/tg-20261110-200330-fxdp-2.jpg",
         "/assets/img/tg-20261110-200330-fxdp-3.jpg"
